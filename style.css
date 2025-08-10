@@ -1,0 +1,86 @@
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Game-Cont{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    background: rgb(195, 210, 172);
+    padding: 20px;
+    border-radius: 10px;
+    width: 50%;
+}
+.Game-Cont h1{
+    font-size: 40px;
+}
+#playagain-btn{
+    border: none;
+    background: rgb(47, 255, 54);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#playagain-btn:hover{
+    opacity: 0.5;
+}
+#reset-btn{
+    border: none;
+    background: rgb(255, 47, 47);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#reset-btn:hover{
+    opacity: 0.5;
+}
+.Game-Btn{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin: 20px 0;
+    
+}
+.Game-Btn button{
+    height: 100px;
+    width: 100px;
+    border: 1px solid rgb(215, 215, 215);
+    cursor: pointer;
+    background: rgb(4, 65, 4);
+    color: white;
+    font-size: 60px;
+}
+
+.Game-Btn button:disabled{
+    opacity: 0.8;
+    background: rgb(64, 203, 140);
+    cursor: not-allowed;
+}
+
+.hide{
+    display: none;
+}
+.Player{
+    display: flex;
+    gap: 4rem;
+}
+.Player p{
+    font-size: 20px;
+    color: rgb(9, 9, 58);
+}
+.Player span{
+    font-weight: bold;
+}
+.Again-Btn{
+    display: flex;
+    gap: 5.5rem;
+}
+#win-msg{
+    color: rgb(3, 3, 66);
+    font-size: 35px;
+    font-weight: bolder;
+}
